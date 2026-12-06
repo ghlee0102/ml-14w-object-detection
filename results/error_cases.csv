@@ -1,0 +1,10 @@
+﻿이미지,유형,정답,예측,conf,IoU,크기,면적구간
+000000000042.jpg,FN·클래스 혼동,dog,teddy bear,0.41,0.94,348×244,L
+000000000042.jpg,FP·클래스 혼동,dog,teddy bear,0.41,0.94,345×249,L
+000000000049.jpg,FN·미검출,person,-,,0.0,15×9,S
+000000000061.jpg,FN·위치 부정확,person,person,0.46,0.43,48×57,M
+000000000061.jpg,FN·위치 부정확,elephant,elephant,0.26,0.41,83×48,M
+000000000061.jpg,FN·위치 부정확,person,person,0.46,0.27,34×54,M
+000000000061.jpg,FP·중복/부분 박스,person,person,0.46,0.43,91×70,M
+000000000061.jpg,FP·중복/부분 박스,elephant,elephant,0.26,0.41,41×60,M
+000000000061.jpg,FP·클래스 혼동,elephant,horse,0.26,0.84,146×90,L
